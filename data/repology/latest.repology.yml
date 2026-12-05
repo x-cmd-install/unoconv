@@ -1,52 +1,16 @@
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
   srcname: unoconv
   binnames:
     - unoconv
   visiblename: unoconv
   version: "0.7"
-  origversion: 0.7-2ubuntu1
+  origversion: 0.7-1.1
   status: outdated
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
+    - bernat@debian.org
   categories:
     - universe/text
-- repo: aosc
-  srcname: app-doc/unoconv
-  binname: unoconv
-  visiblename: unoconv
-  version: 0.9.0
-  origversion: 0.9.0-3
-  status: newest
-  summary: LibreOffice based document converter
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: aur
-  srcname: unoconv
-  binname: unoconv
-  visiblename: unoconv
-  version: 0.9.0
-  origversion: 0.9.0-3
-  status: newest
-  summary: Libreoffice-based document converter
-  maintainers:
-    - alerque@aur
-  licenses:
-    - GPL-2.0-only
-- repo: centos_7
-  subrepo: os
-  srcname: unoconv
-  visiblename: unoconv
-  version: "0.6"
-  origversion: 0.6-8.el7
-  status: outdated
-  summary: Tool to convert between any document format supported by LibreOffice
-  licenses:
-    - GPLv2
-  categories:
-    - System Environment/Base
 - repo: debian_11
   subrepo: bullseye/main
   srcname: unoconv
@@ -123,20 +87,6 @@
     - GPL-2.0-only
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: 0.9.0
-  origversion: 0.9.0-12.fc39
-  status: newest
-  summary: A tool to convert documents from/to any format supported by LibreOffice
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: unoconv
@@ -151,6 +101,18 @@
     - GPL-2.0-only
   categories:
     - Unspecified
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: unoconv
+  visiblename: unoconv
+  version: 0.9.0
+  origversion: 0.9.0-bp155.2.10
+  status: newest
+  summary: Tool to convert between any document format supported by LibreOffice
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Productivity/File utilities
 - repo: fedora_41
   subrepo: release
   srcname: unoconv
@@ -207,6 +169,18 @@
     - GPL-2.0-only
   categories:
     - Unspecified
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: unoconv
+  visiblename: unoconv
+  version: 0.9.0
+  origversion: 0.9.0-bp156.3.1
+  status: newest
+  summary: Tool to convert between any document format supported by LibreOffice
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Productivity/File utilities
 - repo: fedora_45
   subrepo: release
   srcname: unoconv
@@ -385,6 +359,17 @@
     - bjorn.forsman@gmail.com
   licenses:
     - GPL-2.0-only
+- repo: nix_stable_26_11
+  srcname: unoconv
+  visiblename: unoconv
+  version: 0.9.0
+  origversion: null
+  status: newest
+  summary: Convert between any document format supported by LibreOffice/OpenOffice
+  maintainers:
+    - bjorn.forsman@gmail.com
+  licenses:
+    - GPL-2.0-only
 - repo: nix_unstable
   srcname: unoconv
   visiblename: unoconv
@@ -472,30 +457,6 @@
     - GPLv2
   categories:
     - File tools
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: unoconv
-  visiblename: unoconv
-  version: 0.9.0
-  origversion: 0.9.0-bp155.2.10
-  status: newest
-  summary: Tool to convert between any document format supported by LibreOffice
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Productivity/File utilities
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: unoconv
-  visiblename: unoconv
-  version: 0.9.0
-  origversion: 0.9.0-bp156.3.1
-  status: newest
-  summary: Tool to convert between any document format supported by LibreOffice
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Productivity/File utilities
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: unoconv
@@ -571,19 +532,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - converters
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: "0.7"
-  origversion: 0.7-2ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/text
 - repo: pkgsrc_2026_3
   srcname: converters/unoconv
   binname: unoconv
@@ -614,19 +562,6 @@
   version: 0.9.0
   origversion: 0.9.0-1
   status: newest
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: "0.7"
-  origversion: 0.7-1.1
-  status: outdated
-  maintainers:
-    - bernat@debian.org
-  categories:
-    - text
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: unoconv
@@ -734,19 +669,6 @@
     - bernat@debian.org
   categories:
     - universe/text
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: "0.7"
-  origversion: 0.7-1.1
-  status: outdated
-  maintainers:
-    - bernat@debian.org
-  categories:
-    - universe/text
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: unoconv
@@ -799,6 +721,32 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/text
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: unoconv
+  binnames:
+    - unoconv
+  visiblename: unoconv
+  version: "0.7"
+  origversion: 0.7-2ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/text
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: unoconv
+  binnames:
+    - unoconv
+  visiblename: unoconv
+  version: "0.7"
+  origversion: 0.7-2ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/text
 - repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: unoconv
@@ -832,3 +780,39 @@
   origversion: null
   status: outdated
   summary: free software
+- repo: centos_7
+  subrepo: os
+  srcname: unoconv
+  visiblename: unoconv
+  version: "0.6"
+  origversion: 0.6-8.el7
+  status: outdated
+  summary: Tool to convert between any document format supported by LibreOffice
+  licenses:
+    - GPLv2
+  categories:
+    - System Environment/Base
+- repo: aosc
+  srcname: app-doc/unoconv
+  binname: unoconv
+  visiblename: unoconv
+  version: 0.9.0
+  origversion: 0.9.0-3
+  status: newest
+  summary: LibreOffice based document converter
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: aur
+  srcname: unoconv
+  binname: unoconv
+  visiblename: unoconv
+  version: 0.9.0
+  origversion: 0.9.0-3
+  status: newest
+  summary: Libreoffice-based document converter
+  maintainers:
+    - alerque@aur
+  licenses:
+    - GPL-2.0-only
