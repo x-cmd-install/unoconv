@@ -1,5 +1,5 @@
-- repo: pureos_byzantium
-  subrepo: byzantium/main
+- repo: debian_11
+  subrepo: bullseye/main
   srcname: unoconv
   binnames:
     - unoconv
@@ -47,19 +47,6 @@
     - GPLv2
   categories:
     - System Environment/Base
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: "0.7"
-  origversion: 0.7-2
-  status: outdated
-  maintainers:
-    - bernat@debian.org
-  categories:
-    - text
 - repo: debian_12
   subrepo: bookworm/main
   srcname: unoconv
@@ -94,32 +81,6 @@
   visiblename: unoconv
   version: "0.7"
   origversion: 0.7-2
-  status: outdated
-  maintainers:
-    - bernat@debian.org
-  categories:
-    - text
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: "0.7"
-  origversion: 0.7-2
-  status: outdated
-  maintainers:
-    - bernat@debian.org
-  categories:
-    - text
-- repo: raspbian_stable
-  subrepo: main
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: "0.7"
-  origversion: 0.7-2.1
   status: outdated
   maintainers:
     - bernat@debian.org
@@ -431,19 +392,6 @@
     - ports@openbsd.org
   categories:
     - converters
-- repo: raspbian_testing
-  subrepo: main
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: "0.7"
-  origversion: 0.7-2.1
-  status: outdated
-  maintainers:
-    - bernat@debian.org
-  categories:
-    - text
 - repo: openmamba
   subrepo: base
   srcname: unoconv
@@ -607,6 +555,19 @@
     - pkgsrc-users@netbsd.org
   categories:
     - converters
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: unoconv
+  binnames:
+    - unoconv
+  visiblename: unoconv
+  version: "0.7"
+  origversion: 0.7-2ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/text
 - repo: pkgsrc_2026_3
   srcname: converters/unoconv
   binname: unoconv
@@ -637,6 +598,58 @@
   version: 0.9.0
   origversion: 0.9.0-1
   status: newest
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: unoconv
+  binnames:
+    - unoconv
+  visiblename: unoconv
+  version: "0.7"
+  origversion: 0.7-2
+  status: outdated
+  maintainers:
+    - bernat@debian.org
+  categories:
+    - text
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: unoconv
+  binnames:
+    - unoconv
+  visiblename: unoconv
+  version: "0.7"
+  origversion: 0.7-2
+  status: outdated
+  maintainers:
+    - bernat@debian.org
+  categories:
+    - text
+- repo: raspbian_stable
+  subrepo: main
+  srcname: unoconv
+  binnames:
+    - unoconv
+  visiblename: unoconv
+  version: "0.7"
+  origversion: 0.7-2.1
+  status: outdated
+  maintainers:
+    - bernat@debian.org
+  categories:
+    - text
+- repo: raspbian_testing
+  subrepo: main
+  srcname: unoconv
+  binnames:
+    - unoconv
+  visiblename: unoconv
+  version: "0.7"
+  origversion: 0.7-2.1
+  status: outdated
+  maintainers:
+    - bernat@debian.org
+  categories:
+    - text
 - repo: rosa_2019_1
   subrepo: main/release
   srcname: unoconv
@@ -770,19 +783,6 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/text
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: unoconv
-  binnames:
-    - unoconv
-  visiblename: unoconv
-  version: "0.7"
-  origversion: 0.7-2ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/text
 - repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: unoconv
@@ -796,6 +796,18 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - universe/text
+- repo: vaur
+  srcname: unoconv
+  binname: unoconv
+  visiblename: unoconv
+  version: 0.9.0
+  origversion: 0.9.0-3
+  status: newest
+  summary: Libreoffice-based document converter
+  maintainers:
+    - alerque@aur
+  licenses:
+    - GPL-2.0-only
 - repo: void_x86_64
   subrepo: x86_64
   srcname: unoconv
@@ -809,10 +821,3 @@
     - antonio@antoniomalcolm.com
   licenses:
     - GPL-2.0-only
-- repo: wikidata
-  srcname: Q28975535
-  visiblename: unoconv
-  version: 0.8.2
-  origversion: null
-  status: outdated
-  summary: free software
